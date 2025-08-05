@@ -1,0 +1,319 @@
+
+Grade & Comments for HW1.grades
+-------------------------
+  HW1 Grade: 21.875 / 50
+  
+  stress_test1         Score:     0 / 3.125 
+  stress_test3         Score:     0 / 3.125 
+  stress_test          Score:     0 / 3.125 
+  empty                Score:     0 / 6.25  
+  test                 Score:     0 / 12.5  
+  junk_test            Score:  6.25 / 6.25  ✔✔✔
+  Simple_Lib           Score:  12.5 / 12.5  ✔✔✔
+  stress_test2         Score: 3.125 / 3.125 ✔✔✔
+  ---------------------------------------
+  GRADING DETAILS
+  
+  grading based on file: HW1.tar
+  
+  mad_libs.cpp
+  Makefile
+  --------------------------------------------------------
+  
+  TEST: test CMD LINE: runner HW1 < $inputFile
+  
+  The cmd line is: runner HW1 < $inputFile
+  
+  File: ${inputFile}.txt
+  Hello there
+  this is a _noun_
+  we will _verb_ what this does
+  What is this _an_event_ 
+  
+  File: $inputFile
+  test.txt
+  Logan
+  skip
+  birthday
+  exit
+  
+  
+  Your Output/Master Output:
+  
+  [1;32mPlease enter a valid Mad Libs File or 'exit' to close: test.txt                                   [1;34m  [1;32m    Please enter a valid Mad Libs File or 'exit' to close: test.txt[0;0m
+  [1;32mPlease enter a "noun": Logan                                                                      [1;34m  [1;32m    Please enter a "noun": Logan[0;0m
+  [1;32mPlease enter a "verb": skip                                                                       [1;34m  [1;32m    Please enter a "verb": skip[0;0m
+  [1;31mPlease enter a "anevent": birthday                                                                [1;34m |[1;32m    Please enter a "an event": birthday[0;0m
+  [1;32mYour MadLib!                                                                                      [1;34m  [1;32m    Your MadLib![0;0m
+  [0;0m[0;0m
+  [1;32mHello there                                                                                       [1;34m  [1;32m    Hello there[0;0m
+  [1;32mthis is a Logan                                                                                   [1;34m  [1;32m    this is a Logan[0;0m
+  [1;32mwe will skip what this does                                                                       [1;34m  [1;32m    we will skip what this does[0;0m
+  [1;32mWhat is this birthday                                                                             [1;34m  [1;32m    What is this birthday[0;0m
+  [0;0m[0;0m
+  [1;32mPlease enter a valid Mad Libs File or 'exit' to close: exit                                       [1;34m  [1;32m    Please enter a valid Mad Libs File or 'exit' to close: exit[0;0m
+  [1;32mExiting program, Thanks for playing!                                                              [1;34m  [1;32m    Exiting program, Thanks for playing![0;0m
+  
+  test                 Score:     0 / 12.5  
+  --------------------------------------------------------
+  
+  TEST: Simple_Lib CMD LINE: runner HW1 < $inputFile
+  
+  The cmd line is: runner HW1 < $inputFile
+  
+  File: ${inputFile}.txt
+  I went to the _adjective_  _noun_  with my _adjective_  _noun_ 
+  We saw a _adjective_  _noun_  and a _adjective_  _noun_ 
+  We ate a _adjective_  _food_  and drank a _adjective_  _drink_ 
+  We had a _adjective_  time.
+  
+  
+  File: $inputFile
+  Simple_Lib.txt
+  funny
+  bar
+  furry
+  ardvark
+  skinny
+  elephant
+  fat
+  eel
+  refried
+  beans
+  cold
+  brew
+  horrible
+  exit
+  
+  
+  
+  Your Output/Master Output:
+  
+  [1;32mPlease enter a valid Mad Libs File or 'exit' to close: Simple_Lib.txt                                   Please enter a valid Mad Libs File or 'exit' to close: Simple_Lib.txt[0;0m
+  [1;32mPlease enter a "adjective": funny                                                                       Please enter a "adjective": funny[0;0m
+  [1;32mPlease enter a "noun": bar                                                                              Please enter a "noun": bar[0;0m
+  [1;32mPlease enter a "adjective": furry                                                                       Please enter a "adjective": furry[0;0m
+  [1;32mPlease enter a "noun": ardvark                                                                          Please enter a "noun": ardvark[0;0m
+  [1;32mPlease enter a "adjective": skinny                                                                      Please enter a "adjective": skinny[0;0m
+  [1;32mPlease enter a "noun": elephant                                                                         Please enter a "noun": elephant[0;0m
+  [1;32mPlease enter a "adjective": fat                                                                         Please enter a "adjective": fat[0;0m
+  [1;32mPlease enter a "noun": eel                                                                              Please enter a "noun": eel[0;0m
+  [1;32mPlease enter a "adjective": refried                                                                     Please enter a "adjective": refried[0;0m
+  [1;32mPlease enter a "food": beans                                                                            Please enter a "food": beans[0;0m
+  [1;32mPlease enter a "adjective": cold                                                                        Please enter a "adjective": cold[0;0m
+  [1;32mPlease enter a "drink": brew                                                                            Please enter a "drink": brew[0;0m
+  [1;32mPlease enter a "adjective": horrible                                                                    Please enter a "adjective": horrible[0;0m
+  [1;32mYour MadLib!                                                                                            Your MadLib![0;0m
+  [1;32m[0;0m
+  [1;32mI went to the funny bar with my furry ardvark                                                           I went to the funny bar with my furry ardvark[0;0m
+  [1;32mWe saw a skinny elephant and a fat eel                                                                  We saw a skinny elephant and a fat eel[0;0m
+  [1;32mWe ate a refried beans and drank a cold brew                                                            We ate a refried beans and drank a cold brew[0;0m
+  [1;32mWe had a horrible time.                                                                                 We had a horrible time.[0;0m
+  [1;32m[0;0m
+  [1;32mPlease enter a valid Mad Libs File or 'exit' to close: exit                                             Please enter a valid Mad Libs File or 'exit' to close: exit[0;0m
+  [1;32mExiting program, Thanks for playing!                                                                    Exiting program, Thanks for playing![0;0m
+  
+  Simple_Lib           Score:  12.5 / 12.5  ✔✔✔
+  --------------------------------------------------------
+  
+  TEST: junk_test CMD LINE: runner HW1 < $inputFile
+  
+  The cmd line is: runner HW1 < $inputFile
+  
+  File: ${inputFile}.txt
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Dolor sit amet consectetur adipiscing elit pellentesque. 
+  Elementum tempus egestas sed sed risus. Massa vitae tortor condimentum lacinia quis vel. Proin fermentum leo vel orci porta. Vel risus commodo viverra maecenas accumsan lacus. 
+  Volutpat commodo sed egestas egestas fringilla phasellus faucibus scelerisque eleifend. In dictum non consectetur a. Neque ornare aenean euismod elementum nisi quis eleifend. 
+  Posuere ac ut consequat semper viverra nam libero justo laoreet. Vitae suscipit tellus mauris a diam maecenas sed enim ut. Sit amet mauris commodo quis imperdiet massa tincidunt. 
+  Gravida in fermentum et sollicitudin ac orci phasellus egestas tellus.
+  
+  File: $inputFile
+  junk_test.txt
+  exit
+  
+  
+  Your Output/Master Output:
+  
+  [1;32mPlease enter a valid Mad Libs File or 'exit' to close: junk_test.txt                                    Please enter a valid Mad Libs File or 'exit' to close: junk_test.txt[0;0m
+  [1;32mYour MadLib!                                                                                            Your MadLib![0;0m
+  [1;32m[0;0m
+  [1;32mLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut lab        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut lab[0;0m
+  [1;32mElementum tempus egestas sed sed risus. Massa vitae tortor condimentum lacinia quis vel. Proin f        Elementum tempus egestas sed sed risus. Massa vitae tortor condimentum lacinia quis vel. Proin f[0;0m
+  [1;32mVolutpat commodo sed egestas egestas fringilla phasellus faucibus scelerisque eleifend. In dictu        Volutpat commodo sed egestas egestas fringilla phasellus faucibus scelerisque eleifend. In dictu[0;0m
+  [1;32mPosuere ac ut consequat semper viverra nam libero justo laoreet. Vitae suscipit tellus mauris a         Posuere ac ut consequat semper viverra nam libero justo laoreet. Vitae suscipit tellus mauris a [0;0m
+  [1;32mGravida in fermentum et sollicitudin ac orci phasellus egestas tellus.                                  Gravida in fermentum et sollicitudin ac orci phasellus egestas tellus.[0;0m
+  [1;32m[0;0m
+  [1;32mPlease enter a valid Mad Libs File or 'exit' to close: exit                                             Please enter a valid Mad Libs File or 'exit' to close: exit[0;0m
+  [1;32mExiting program, Thanks for playing!                                                                    Exiting program, Thanks for playing![0;0m
+  
+  junk_test            Score:  6.25 / 6.25  ✔✔✔
+  --------------------------------------------------------
+  
+  TEST: empty CMD LINE: runner HW1 < $inputFile
+  
+  The cmd line is: runner HW1 < $inputFile
+  
+  File: ${inputFile}.txt
+  
+  
+  File: $inputFile
+  empty.txt
+  exit
+  
+  
+  Your Output/Master Output:
+  
+  [1;32mPlease enter a valid Mad Libs File or 'exit' to close: empty.txt                                  [1;34m  [1;32m    Please enter a valid Mad Libs File or 'exit' to close: empty.txt[0;0m
+  [1;34m[1;32m                                                                                                  [1;34m >[1;32m    Your MadLib![0;0m
+  [1;34m[1;32m                                                                                                  [1;34m >[1;32m[0;0m
+  [1;34m[1;32m                                                                                                  [1;34m >[1;32m[0;0m
+  [1;32mPlease enter a valid Mad Libs File or 'exit' to close: exit                                       [1;34m  [1;32m    Please enter a valid Mad Libs File or 'exit' to close: exit[0;0m
+  [1;32mExiting program, Thanks for playing!                                                              [1;34m  [1;32m    Exiting program, Thanks for playing![0;0m
+  
+  empty                Score:     0 / 6.25  
+  --------------------------------------------------------
+  
+  TEST: stress_test1 CMD LINE: runner HW1 < $inputFile
+  
+  The cmd line is: runner HW1 < $inputFile
+  
+  File: ${inputFile}.txt
+  _An_Event_ is the best way to start a line
+  
+  File: $inputFile
+  stress_test1.txt
+  The creation and foundation of all life
+  exit
+  
+  
+  Your Output/Master Output:
+  
+  [1;32mPlease enter a valid Mad Libs File or 'exit' to close: stress_test1.txt                           [1;34m  [1;32m    Please enter a valid Mad Libs File or 'exit' to close: stress_test1.txt[0;0m
+  [1;31mPlease enter a "AnEvent": The creation and foundation of all life                                 [1;34m |[1;32m    Please enter a "An Event": The creation and foundation of all life[0;0m
+  [1;32mYour MadLib!                                                                                      [1;34m  [1;32m    Your MadLib![0;0m
+  [0;0m[0;0m
+  [1;32mThe creation and foundation of all life is the best way to start a line                           [1;34m  [1;32m    The creation and foundation of all life is the best way to start a line[0;0m
+  [0;0m[0;0m
+  [1;32mPlease enter a valid Mad Libs File or 'exit' to close: exit                                       [1;34m  [1;32m    Please enter a valid Mad Libs File or 'exit' to close: exit[0;0m
+  [1;32mExiting program, Thanks for playing!                                                              [1;34m  [1;32m    Exiting program, Thanks for playing![0;0m
+  
+  stress_test1         Score:     0 / 3.125 
+  --------------------------------------------------------
+  
+  TEST: stress_test2 CMD LINE: runner HW1 < $inputFile
+  
+  The cmd line is: runner HW1 < $inputFile
+  
+  File: ${inputFile}.txt
+  The worst way to end a line is with a _adjective
+  The best way is to end with a _statement_
+  
+  
+  File: $inputFile
+  stress_test2.txt
+  Wonderful world
+  exit
+  
+  
+  Your Output/Master Output:
+  
+  [1;32mPlease enter a valid Mad Libs File or 'exit' to close: stress_test2.txt                                 Please enter a valid Mad Libs File or 'exit' to close: stress_test2.txt[0;0m
+  [1;32mPlease enter a "statement": Wonderful world                                                             Please enter a "statement": Wonderful world[0;0m
+  [1;32mYour MadLib!                                                                                            Your MadLib![0;0m
+  [1;32m[0;0m
+  [1;32mThe worst way to end a line is with a _adjective                                                        The worst way to end a line is with a _adjective[0;0m
+  [1;32mThe best way is to end with a Wonderful world                                                           The best way is to end with a Wonderful world[0;0m
+  [1;32m[0;0m
+  [1;32mPlease enter a valid Mad Libs File or 'exit' to close: exit                                             Please enter a valid Mad Libs File or 'exit' to close: exit[0;0m
+  [1;32mExiting program, Thanks for playing!                                                                    Exiting program, Thanks for playing![0;0m
+  
+  stress_test2         Score: 3.125 / 3.125 ✔✔✔
+  --------------------------------------------------------
+  
+  TEST: stress_test3 CMD LINE: runner HW1 < $inputFile
+  
+  The cmd line is: runner HW1 < $inputFile
+  
+  File: ${inputFile}.txt
+  No one likes when a _a_type_of_bird_ _color_ _large_animal_ _active_tense_verb_ at you
+  
+  File: $inputFile
+  stress_test3.txt
+  Bird of Paradise
+  Green
+  Bear
+  Rushes
+  exit
+  
+  
+  Your Output/Master Output:
+  
+  [1;32mPlease enter a valid Mad Libs File or 'exit' to close: stress_test3.txt                           [1;34m  [1;32m    Please enter a valid Mad Libs File or 'exit' to close: stress_test3.txt[0;0m
+  [1;31mPlease enter a "atypeofbird": Bird of Paradise                                                    [1;34m |[1;32m    Please enter a "a type of bird": Bird of Paradise[0;0m
+  [1;32mPlease enter a "color": Green                                                                     [1;34m  [1;32m    Please enter a "color": Green[0;0m
+  [1;31mPlease enter a "largeanimal": Bear                                                                [1;34m |[1;32m    Please enter a "large animal": Bear[0;0m
+  [1;31mPlease enter a "activetenseverb": Rushes                                                          [1;34m |[1;32m    Please enter a "active tense verb": Rushes[0;0m
+  [1;32mYour MadLib!                                                                                      [1;34m  [1;32m    Your MadLib![0;0m
+  [0;0m[0;0m
+  [1;32mNo one likes when a Bird of Paradise Green Bear Rushes at you                                     [1;34m  [1;32m    No one likes when a Bird of Paradise Green Bear Rushes at you[0;0m
+  [0;0m[0;0m
+  [1;32mPlease enter a valid Mad Libs File or 'exit' to close: exit                                       [1;34m  [1;32m    Please enter a valid Mad Libs File or 'exit' to close: exit[0;0m
+  [1;32mExiting program, Thanks for playing!                                                              [1;34m  [1;32m    Exiting program, Thanks for playing![0;0m
+  
+  stress_test3         Score:     0 / 3.125 
+  --------------------------------------------------------
+  
+  TEST: stress_test CMD LINE: runner HW1 < $inputFile
+  
+  The cmd line is: runner HW1 < $inputFile
+  
+  File: ${inputFile}.txt
+  _An_Event_ is the best way to start a line
+  And the worst way to end a line is with a _adjective_
+  No one likes when _color_ _large_animal_ _active_tense_verb_ at you
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Dolor sit amet consectetur adipiscing elit pellentesque. 
+  Elementum tempus egestas sed sed risus. Massa vitae tortor condimentum lacinia quis vel. Proin fermentum leo vel orci porta. Vel risus commodo viverra maecenas accumsan lacus. 
+  Volutpat commodo sed egestas egestas fringilla phasellus faucibus scelerisque eleifend. In dictum non consectetur a. Neque ornare aenean euismod elementum nisi quis eleifend. 
+  Posuere ac ut consequat semper viverra nam libero justo laoreet. Vitae suscipit tellus mauris a diam maecenas sed enim ut. Sit amet mauris commodo quis imperdiet massa tincidunt. 
+  Gravida in fermentum et sollicitudin ac orci phasellus egestas tellus.
+  We _Adjective_ a good stress test huh?
+  
+  File: $inputFile
+  stress_test.txt
+  CT301
+  Silly Adjective
+  Green, like the green from a stoplight reflecting off of wet pavement at night
+  Otter
+  Playing Tennis in the middle of the night
+  love
+  exit
+  
+  
+  Your Output/Master Output:
+  
+  [1;32mPlease enter a valid Mad Libs File or 'exit' to close: stress_test.txt                            [1;34m  [1;32m    Please enter a valid Mad Libs File or 'exit' to close: stress_test.txt[0;0m
+  [1;31mPlease enter a "AnEvent": CT301                                                                   [1;34m |[1;32m    Please enter a "An Event": CT301[0;0m
+  [1;32mPlease enter a "statement": Silly Adjective                                                       [1;34m  [1;32m    Please enter a "statement": Silly Adjective[0;0m
+  [1;32mPlease enter a "color": Green, like the green from a stoplight reflecting off of wet pavement at  [1;34m  [1;32m    Please enter a "color": Green, like the green from a stoplight reflecting off of wet pavement at[0;0m
+  [1;31mPlease enter a "largeanimal": Otter                                                               [1;34m |[1;32m    Please enter a "large animal": Otter[0;0m
+  [1;31mPlease enter a "activetenseverb": Playing Tennis in the middle of the night                       [1;34m |[1;32m    Please enter a "active tense verb": Playing Tennis in the middle of the night[0;0m
+  [1;32mPlease enter a "Adjective": love                                                                  [1;34m  [1;32m    Please enter a "Adjective": love[0;0m
+  [1;32mYour MadLib!                                                                                      [1;34m  [1;32m    Your MadLib![0;0m
+  [0;0m[0;0m
+  [1;32mCT301 is the best way to start a line                                                             [1;34m  [1;32m    CT301 is the best way to start a line[0;0m
+  [1;32mThe worst way to end a line is with a _adjective                                                  [1;34m  [1;32m    The worst way to end a line is with a _adjective[0;0m
+  [1;32mThe best way is to end with a Silly Adjective                                                     [1;34m  [1;32m    The best way is to end with a Silly Adjective[0;0m
+  [1;32mNo one likes when Green, like the green from a stoplight reflecting off of wet pavement at night  [1;34m  [1;32m    No one likes when Green, like the green from a stoplight reflecting off of wet pavement at night[0;0m
+  [1;32mLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut lab  [1;34m  [1;32m    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut lab[0;0m
+  [1;32mElementum tempus egestas sed sed risus. Massa vitae tortor condimentum lacinia quis vel. Proin f  [1;34m  [1;32m    Elementum tempus egestas sed sed risus. Massa vitae tortor condimentum lacinia quis vel. Proin f[0;0m
+  [1;32mVolutpat commodo sed egestas egestas fringilla phasellus faucibus scelerisque eleifend. In dictu  [1;34m  [1;32m    Volutpat commodo sed egestas egestas fringilla phasellus faucibus scelerisque eleifend. In dictu[0;0m
+  [1;32mPosuere ac ut consequat semper viverra nam libero justo laoreet. Vitae suscipit tellus mauris a   [1;34m  [1;32m    Posuere ac ut consequat semper viverra nam libero justo laoreet. Vitae suscipit tellus mauris a [0;0m
+  [1;32mGravida in fermentum et sollicitudin ac orci phasellus egestas tellus.                            [1;34m  [1;32m    Gravida in fermentum et sollicitudin ac orci phasellus egestas tellus.[0;0m
+  [1;32mWe love a good stress test huh?                                                                   [1;34m  [1;32m    We love a good stress test huh?[0;0m
+  [0;0m[0;0m
+  [1;32mPlease enter a valid Mad Libs File or 'exit' to close: exit                                       [1;34m  [1;32m    Please enter a valid Mad Libs File or 'exit' to close: exit[0;0m
+  [1;32mExiting program, Thanks for playing!                                                              [1;34m  [1;32m    Exiting program, Thanks for playing![0;0m
+  
+  stress_test          Score:     0 / 3.125 
+  --------------------------------------------------------
+

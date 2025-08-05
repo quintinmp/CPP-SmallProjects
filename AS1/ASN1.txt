@@ -1,0 +1,234 @@
+
+Grade & Comments for ASN1.grades
+-------------------------
+  ASN1 Grade: 25 / 25
+  
+  compile_constr       Score:   0.5 / 0.5   ✔✔✔
+  compile_errors       Score:   0.5 / 0.5   ✔✔✔
+  compile_nextGen      Score:   0.5 / 0.5   ✔✔✔
+  compile_output       Score:   0.5 / 0.5   ✔✔✔
+  compile_static       Score:   0.5 / 0.5   ✔✔✔
+  constr_test          Score:   4.5 / 4.5   ✔✔✔
+  error_test           Score:   4.5 / 4.5   ✔✔✔
+  test_NextGen         Score:   4.5 / 4.5   ✔✔✔
+  test_output          Score:   4.5 / 4.5   ✔✔✔
+  test_static          Score:   4.5 / 4.5   ✔✔✔
+  ---------------------------------------
+  GRADING DETAILS
+  
+  grading based on file: ASN1.tar
+  
+  game_of_life.cpp
+  test.cpp
+  Makefile
+  game_of_life.h
+  --------------------------------------------------------
+  
+  TEST: compile_constr CMD LINE: g++ -std=c++20 -Wall -Werror -Wfatal-errors -o constr_test constructor.cpp ASN1.a
+  
+  The cmd line is: g++ -std=c++20 -Wall -Werror -Wfatal-errors -o constr_test constructor.cpp ASN1.a
+  
+  Your Output/Master Output:
+  
+  
+  compile_constr       Score:   0.5 / 0.5   ✔✔✔
+  --------------------------------------------------------
+  
+  TEST: constr_test CMD LINE: ./constr_test
+  
+  The cmd line is: ./constr_test
+  
+  File: input/gamestarter.txt
+  5 15
+  -----
+  -**--
+  -**--
+  -----
+  -***-
+  
+  Your Output/Master Output:
+  
+  
+  constr_test          Score:   4.5 / 4.5   ✔✔✔
+  --------------------------------------------------------
+  
+  TEST: compile_errors CMD LINE: g++ -std=c++20 -Wall -Werror -Wfatal-errors -o error_test errors.cpp ASN1.a
+  
+  The cmd line is: g++ -std=c++20 -Wall -Werror -Wfatal-errors -o error_test errors.cpp ASN1.a
+  
+  Your Output/Master Output:
+  
+  
+  compile_errors       Score:   0.5 / 0.5   ✔✔✔
+  --------------------------------------------------------
+  
+  TEST: error_test CMD LINE: ./error_test
+  
+  The cmd line is: ./error_test
+  
+  Your Output/Master Output:
+  
+  [1;32mCorrect Error Caught                                                                                    Correct Error Caught[0;0m
+  [1;32mCorrect Error Caught                                                                                    Correct Error Caught[0;0m
+  
+  error_test           Score:   4.5 / 4.5   ✔✔✔
+  --------------------------------------------------------
+  
+  TEST: compile_output CMD LINE: g++ -std=c++20 -Wall -Werror -Wfatal-errors -o test_output simple_out.cpp ASN1.a
+  
+  The cmd line is: g++ -std=c++20 -Wall -Werror -Wfatal-errors -o test_output simple_out.cpp ASN1.a
+  
+  Your Output/Master Output:
+  
+  
+  compile_output       Score:   0.5 / 0.5   ✔✔✔
+  --------------------------------------------------------
+  
+  TEST: test_output CMD LINE: ./test_output
+  
+  The cmd line is: ./test_output
+  
+  File: input/gamestarter.txt
+  5 15
+  -----
+  -**--
+  -**--
+  -----
+  -***-
+  
+  Your Output/Master Output:
+  
+  [1;32mGeneration: 0                                                                                           Generation: 0[0;0m
+  [1;32m-----                                                                                                   -----[0;0m
+  [1;32m-**--                                                                                                   -**--[0;0m
+  [1;32m-**--                                                                                                   -**--[0;0m
+  [1;32m-----                                                                                                   -----[0;0m
+  [1;32m-***-                                                                                                   -***-[0;0m
+  [1;32m[0;0m
+  [1;32mGeneration: 0                                                                                           Generation: 0[0;0m
+  [1;32m-----                                                                                                   -----[0;0m
+  [1;32m-**--                                                                                                   -**--[0;0m
+  [1;32m-**--                                                                                                   -**--[0;0m
+  [1;32m-----                                                                                                   -----[0;0m
+  [1;32m-***-                                                                                                   -***-[0;0m
+  [1;32m[0;0m
+  
+  test_output          Score:   4.5 / 4.5   ✔✔✔
+  --------------------------------------------------------
+  
+  TEST: compile_nextGen CMD LINE: g++ -std=c++20 -Wall -Werror -Wfatal-errors -o test_NextGen next_gen.cpp ASN1.a
+  
+  The cmd line is: g++ -std=c++20 -Wall -Werror -Wfatal-errors -o test_NextGen next_gen.cpp ASN1.a
+  
+  Your Output/Master Output:
+  
+  
+  compile_nextGen      Score:   0.5 / 0.5   ✔✔✔
+  --------------------------------------------------------
+  
+  TEST: test_NextGen CMD LINE: ./test_NextGen
+  
+  The cmd line is: ./test_NextGen
+  
+  File: input/Star.txt
+  4 5
+  -**-
+  *--*
+  *--*
+  -**-
+  
+  
+  Your Output/Master Output:
+  
+  [1;32mGeneration: 0                                                                                           Generation: 0[0;0m
+  [1;32m----------                                                                                              ----------[0;0m
+  [1;32m----------                                                                                              ----------[0;0m
+  [1;32m-------**-                                                                                              -------**-[0;0m
+  [1;32m-----*-**-                                                                                              -----*-**-[0;0m
+  [1;32m----*-----                                                                                              ----*-----[0;0m
+  [1;32m-------*--                                                                                              -------*--[0;0m
+  [1;32m---**-*---                                                                                              ---**-*---[0;0m
+  [1;32m---**-----                                                                                              ---**-----[0;0m
+  [1;32m----------                                                                                              ----------[0;0m
+  [1;32m----------                                                                                              ----------[0;0m
+  [1;32m[0;0m
+  [1;32mGeneration: 1                                                                                           Generation: 1[0;0m
+  [1;32m----------                                                                                              ----------[0;0m
+  [1;32m----------                                                                                              ----------[0;0m
+  [1;32m------***-                                                                                              ------***-[0;0m
+  [1;32m------***-                                                                                              ------***-[0;0m
+  [1;32m------***-                                                                                              ------***-[0;0m
+  [1;32m---***----                                                                                              ---***----[0;0m
+  [1;32m---***----                                                                                              ---***----[0;0m
+  [1;32m---***----                                                                                              ---***----[0;0m
+  [1;32m----------                                                                                              ----------[0;0m
+  [1;32m----------                                                                                              ----------[0;0m
+  [1;32m[0;0m
+  [1;32mGeneration: 2                                                                                           Generation: 2[0;0m
+  [1;32m----------                                                                                              ----------[0;0m
+  [1;32m-------*--                                                                                              -------*--[0;0m
+  [1;32m------*-*-                                                                                              ------*-*-[0;0m
+  [1;32m-----*---*                                                                                              -----*---*[0;0m
+  [1;32m----*---*-                                                                                              ----*---*-[0;0m
+  [1;32m---*---*--                                                                                              ---*---*--[0;0m
+  [1;32m--*---*---                                                                                              --*---*---[0;0m
+  [1;32m---*-*----                                                                                              ---*-*----[0;0m
+  [1;32m----*-----                                                                                              ----*-----[0;0m
+  [1;32m----------                                                                                              ----------[0;0m
+  [1;32m[0;0m
+  [1;32mGeneration: 3                                                                                           Generation: 3[0;0m
+  [1;32m----------                                                                                              ----------[0;0m
+  [1;32m-------*--                                                                                              -------*--[0;0m
+  [1;32m------***-                                                                                              ------***-[0;0m
+  [1;32m-----*-***                                                                                              -----*-***[0;0m
+  [1;32m----*---*-                                                                                              ----*---*-[0;0m
+  [1;32m---*---*--                                                                                              ---*---*--[0;0m
+  [1;32m--***-*---                                                                                              --***-*---[0;0m
+  [1;32m---***----                                                                                              ---***----[0;0m
+  [1;32m----*-----                                                                                              ----*-----[0;0m
+  [1;32m----------                                                                                              ----------[0;0m
+  [1;32m[0;0m
+  
+  test_NextGen         Score:   4.5 / 4.5   ✔✔✔
+  --------------------------------------------------------
+  
+  TEST: compile_static CMD LINE: g++ -std=c++20 -Wall -Werror -Wfatal-errors -o test_static static.cpp ASN1.a
+  
+  The cmd line is: g++ -std=c++20 -Wall -Werror -Wfatal-errors -o test_static static.cpp ASN1.a
+  
+  Your Output/Master Output:
+  
+  
+  compile_static       Score:   0.5 / 0.5   ✔✔✔
+  --------------------------------------------------------
+  
+  TEST: test_static CMD LINE: ./test_static
+  
+  The cmd line is: ./test_static
+  
+  File: input/Corners.txt
+  4 5
+  *--*
+  ----
+  ----
+  *--*
+  
+  
+  Your Output/Master Output:
+  
+  [1;32mGeneration: 0                                                                                           Generation: 0[0;0m
+  [1;32m*--*                                                                                                    *--*[0;0m
+  [1;32m----                                                                                                    ----[0;0m
+  [1;32m----                                                                                                    ----[0;0m
+  [1;32m*--*                                                                                                    *--*[0;0m
+  [1;32m[0;0m
+  [1;32mGeneration: 20                                                                                          Generation: 20[0;0m
+  [1;32m*--*                                                                                                    *--*[0;0m
+  [1;32m----                                                                                                    ----[0;0m
+  [1;32m----                                                                                                    ----[0;0m
+  [1;32m*--*                                                                                                    *--*[0;0m
+  [1;32m[0;0m
+  
+  test_static          Score:   4.5 / 4.5   ✔✔✔
+  --------------------------------------------------------
+
